@@ -1,0 +1,743 @@
+{
+  "verified_at_utc": "2026-12-10T13:19:03.567885+00:00",
+  "dashboard_id": 1,
+  "title": "user27 — NYC Taxi: обзор поездок",
+  "slug": "user27-nyc-taxi",
+  "dashboard_path": "/superset/dashboard/user27-nyc-taxi/",
+  "dataset_id": 1,
+  "database_id": 1,
+  "charts": [
+    {
+      "id": 1,
+      "title": "user27 — Поездки",
+      "viz": "big_number_total",
+      "params": {
+        "datasource": "1__table",
+        "time_range": "No filter",
+        "adhoc_filters": [],
+        "row_limit": 10000,
+        "color_scheme": "supersetColors",
+        "show_legend": true,
+        "viz_type": "big_number_total",
+        "metric": {
+          "expressionType": "SQL",
+          "sqlExpression": "COUNT(*)",
+          "label": "Поездки",
+          "hasCustomLabel": true,
+          "optionName": "metric_7535"
+        },
+        "y_axis_format": ",d",
+        "header_font_size": 0.35,
+        "subheader_font_size": 0.12,
+        "subheader": "Все исходные строки"
+      },
+      "query": {
+        "columns": [],
+        "metrics": [
+          {
+            "expressionType": "SQL",
+            "sqlExpression": "COUNT(*)",
+            "label": "Поездки",
+            "hasCustomLabel": true,
+            "optionName": "metric_7535"
+          }
+        ],
+        "filters": [],
+        "extras": {
+          "having": "",
+          "where": ""
+        },
+        "time_range": "No filter",
+        "row_limit": 10000,
+        "orderby": [
+          [
+            {
+              "expressionType": "SQL",
+              "sqlExpression": "COUNT(*)",
+              "label": "Поездки",
+              "hasCustomLabel": true,
+              "optionName": "metric_7535"
+            },
+            false
+          ]
+        ],
+        "order_desc": true,
+        "is_timeseries": false
+      }
+    },
+    {
+      "id": 2,
+      "title": "user27 — Выручка",
+      "viz": "big_number_total",
+      "params": {
+        "datasource": "1__table",
+        "time_range": "No filter",
+        "adhoc_filters": [],
+        "row_limit": 10000,
+        "color_scheme": "supersetColors",
+        "show_legend": true,
+        "viz_type": "big_number_total",
+        "metric": {
+          "expressionType": "SQL",
+          "sqlExpression": "SUM(revenue)",
+          "label": "Выручка",
+          "hasCustomLabel": true,
+          "optionName": "metric_7569"
+        },
+        "y_axis_format": ",.2f",
+        "header_font_size": 0.35,
+        "subheader_font_size": 0.12,
+        "subheader": "По всем поездкам"
+      },
+      "query": {
+        "columns": [],
+        "metrics": [
+          {
+            "expressionType": "SQL",
+            "sqlExpression": "SUM(revenue)",
+            "label": "Выручка",
+            "hasCustomLabel": true,
+            "optionName": "metric_7569"
+          }
+        ],
+        "filters": [],
+        "extras": {
+          "having": "",
+          "where": ""
+        },
+        "time_range": "No filter",
+        "row_limit": 10000,
+        "orderby": [
+          [
+            {
+              "expressionType": "SQL",
+              "sqlExpression": "SUM(revenue)",
+              "label": "Выручка",
+              "hasCustomLabel": true,
+              "optionName": "metric_7569"
+            },
+            false
+          ]
+        ],
+        "order_desc": true,
+        "is_timeseries": false
+      }
+    },
+    {
+      "id": 3,
+      "title": "user27 — Средняя дистанция",
+      "viz": "big_number_total",
+      "params": {
+        "datasource": "1__table",
+        "time_range": "No filter",
+        "adhoc_filters": [],
+        "row_limit": 10000,
+        "color_scheme": "supersetColors",
+        "show_legend": true,
+        "viz_type": "big_number_total",
+        "metric": {
+          "expressionType": "SQL",
+          "sqlExpression": "ROUND(AVG(trip_distance), 6)",
+          "label": "Средняя дистанция",
+          "hasCustomLabel": true,
+          "optionName": "metric_17390"
+        },
+        "y_axis_format": ".6f",
+        "header_font_size": 0.35,
+        "subheader_font_size": 0.12,
+        "subheader": "Среднее по всем поездкам"
+      },
+      "query": {
+        "columns": [],
+        "metrics": [
+          {
+            "expressionType": "SQL",
+            "sqlExpression": "ROUND(AVG(trip_distance), 6)",
+            "label": "Средняя дистанция",
+            "hasCustomLabel": true,
+            "optionName": "metric_17390"
+          }
+        ],
+        "filters": [],
+        "extras": {
+          "having": "",
+          "where": ""
+        },
+        "time_range": "No filter",
+        "row_limit": 10000,
+        "orderby": [
+          [
+            {
+              "expressionType": "SQL",
+              "sqlExpression": "ROUND(AVG(trip_distance), 6)",
+              "label": "Средняя дистанция",
+              "hasCustomLabel": true,
+              "optionName": "metric_17390"
+            },
+            false
+          ]
+        ],
+        "order_desc": true,
+        "is_timeseries": false
+      }
+    },
+    {
+      "id": 4,
+      "title": "user27 — Выручка по районам",
+      "viz": "echarts_timeseries_bar",
+      "params": {
+        "datasource": "1__table",
+        "time_range": "No filter",
+        "adhoc_filters": [],
+        "row_limit": 10000,
+        "color_scheme": "supersetColors",
+        "show_legend": true,
+        "viz_type": "echarts_timeseries_bar",
+        "x_axis": "borough",
+        "metrics": [
+          {
+            "expressionType": "SQL",
+            "sqlExpression": "SUM(revenue)",
+            "label": "Выручка",
+            "hasCustomLabel": true,
+            "optionName": "metric_7569"
+          }
+        ],
+        "groupby": [],
+        "orientation": "horizontal",
+        "show_value": true,
+        "y_axis_format": ".3s",
+        "x_axis_title": "",
+        "y_axis_title": "Выручка"
+      },
+      "query": {
+        "columns": [
+          "borough"
+        ],
+        "metrics": [
+          {
+            "expressionType": "SQL",
+            "sqlExpression": "SUM(revenue)",
+            "label": "Выручка",
+            "hasCustomLabel": true,
+            "optionName": "metric_7569"
+          }
+        ],
+        "filters": [],
+        "extras": {
+          "having": "",
+          "where": ""
+        },
+        "time_range": "No filter",
+        "row_limit": 10000,
+        "orderby": [
+          [
+            {
+              "expressionType": "SQL",
+              "sqlExpression": "SUM(revenue)",
+              "label": "Выручка",
+              "hasCustomLabel": true,
+              "optionName": "metric_7569"
+            },
+            false
+          ]
+        ],
+        "order_desc": true,
+        "is_timeseries": false
+      }
+    },
+    {
+      "id": 5,
+      "title": "user27 — Поездки по поставщикам",
+      "viz": "pie",
+      "params": {
+        "datasource": "1__table",
+        "time_range": "No filter",
+        "adhoc_filters": [],
+        "row_limit": 10000,
+        "color_scheme": "supersetColors",
+        "show_legend": true,
+        "viz_type": "pie",
+        "groupby": [
+          "vendor_id"
+        ],
+        "metric": {
+          "expressionType": "SQL",
+          "sqlExpression": "COUNT(*)",
+          "label": "Поездки",
+          "hasCustomLabel": true,
+          "optionName": "metric_7535"
+        },
+        "show_labels": true,
+        "label_type": "key_percent",
+        "number_format": ",d",
+        "donut": true,
+        "innerRadius": 55,
+        "outerRadius": 70
+      },
+      "query": {
+        "columns": [
+          "vendor_id"
+        ],
+        "metrics": [
+          {
+            "expressionType": "SQL",
+            "sqlExpression": "COUNT(*)",
+            "label": "Поездки",
+            "hasCustomLabel": true,
+            "optionName": "metric_7535"
+          }
+        ],
+        "filters": [],
+        "extras": {
+          "having": "",
+          "where": ""
+        },
+        "time_range": "No filter",
+        "row_limit": 10000,
+        "orderby": [
+          [
+            {
+              "expressionType": "SQL",
+              "sqlExpression": "COUNT(*)",
+              "label": "Поездки",
+              "hasCustomLabel": true,
+              "optionName": "metric_7535"
+            },
+            false
+          ]
+        ],
+        "order_desc": true,
+        "is_timeseries": false
+      }
+    },
+    {
+      "id": 6,
+      "title": "user27 — Дневная витрина",
+      "viz": "table",
+      "params": {
+        "datasource": "1__table",
+        "time_range": "No filter",
+        "adhoc_filters": [],
+        "row_limit": 10000,
+        "color_scheme": "supersetColors",
+        "show_legend": true,
+        "viz_type": "table",
+        "query_mode": "aggregate",
+        "groupby": [
+          "pickup_day"
+        ],
+        "metrics": [
+          {
+            "expressionType": "SQL",
+            "sqlExpression": "COUNT(*)",
+            "label": "Поездки",
+            "hasCustomLabel": true,
+            "optionName": "metric_7535"
+          },
+          {
+            "expressionType": "SQL",
+            "sqlExpression": "SUM(revenue)",
+            "label": "Выручка",
+            "hasCustomLabel": true,
+            "optionName": "metric_7569"
+          },
+          {
+            "expressionType": "SQL",
+            "sqlExpression": "ROUND(AVG(trip_distance), 6)",
+            "label": "Средняя дистанция",
+            "hasCustomLabel": true,
+            "optionName": "metric_17390"
+          }
+        ],
+        "all_columns": [],
+        "page_length": 10,
+        "include_time": false,
+        "table_timestamp_format": "%Y-%m-%d",
+        "order_desc": false,
+        "show_cell_bars": false,
+        "column_config": {
+          "Поездки": {
+            "d3NumberFormat": ",d"
+          },
+          "Выручка": {
+            "d3NumberFormat": ",.2f"
+          },
+          "Средняя дистанция": {
+            "d3NumberFormat": ".6f"
+          }
+        }
+      },
+      "query": {
+        "columns": [
+          "pickup_day"
+        ],
+        "metrics": [
+          {
+            "expressionType": "SQL",
+            "sqlExpression": "COUNT(*)",
+            "label": "Поездки",
+            "hasCustomLabel": true,
+            "optionName": "metric_7535"
+          },
+          {
+            "expressionType": "SQL",
+            "sqlExpression": "SUM(revenue)",
+            "label": "Выручка",
+            "hasCustomLabel": true,
+            "optionName": "metric_7569"
+          },
+          {
+            "expressionType": "SQL",
+            "sqlExpression": "ROUND(AVG(trip_distance), 6)",
+            "label": "Средняя дистанция",
+            "hasCustomLabel": true,
+            "optionName": "metric_17390"
+          }
+        ],
+        "filters": [],
+        "extras": {
+          "having": "",
+          "where": ""
+        },
+        "time_range": "No filter",
+        "row_limit": 10000,
+        "orderby": [
+          [
+            "pickup_day",
+            true
+          ]
+        ],
+        "order_desc": false,
+        "is_timeseries": false
+      }
+    }
+  ],
+  "checks": [
+    {
+      "chart_id": 1,
+      "title": "user27 — Поездки",
+      "data": [
+        {
+          "Поездки": 100000
+        }
+      ],
+      "rowcount": 1
+    },
+    {
+      "chart_id": 2,
+      "title": "user27 — Выручка",
+      "data": [
+        {
+          "Выручка": 3004380.42
+        }
+      ],
+      "rowcount": 1
+    },
+    {
+      "chart_id": 3,
+      "title": "user27 — Средняя дистанция",
+      "data": [
+        {
+          "Средняя дистанция": 4.204318
+        }
+      ],
+      "rowcount": 1
+    },
+    {
+      "chart_id": 4,
+      "title": "user27 — Выручка по районам",
+      "data": [
+        {
+          "borough": "Manhattan",
+          "Выручка": 1997917.31
+        },
+        {
+          "borough": "Queens",
+          "Выручка": 935125.5
+        },
+        {
+          "borough": "Brooklyn",
+          "Выручка": 35329.08
+        },
+        {
+          "borough": "Unknown",
+          "Выручка": 24653.2
+        },
+        {
+          "borough": "Bronx",
+          "Выручка": 8201.23
+        },
+        {
+          "borough": "EWR",
+          "Выручка": 2803.86
+        },
+        {
+          "borough": "Staten Island",
+          "Выручка": 350.24
+        }
+      ],
+      "rowcount": 7
+    },
+    {
+      "chart_id": 5,
+      "title": "user27 — Поездки по поставщикам",
+      "data": [
+        {
+          "vendor_id": 2,
+          "Поездки": 77128
+        },
+        {
+          "vendor_id": 1,
+          "Поездки": 22872
+        }
+      ],
+      "rowcount": 2
+    },
+    {
+      "chart_id": 6,
+      "title": "user27 — Дневная витрина",
+      "data": [
+        {
+          "pickup_day": 1041292800000.0,
+          "Поездки": 2,
+          "Выручка": 0.0,
+          "Средняя дистанция": 0.63
+        },
+        {
+          "pickup_day": 1230768000000.0,
+          "Поездки": 1,
+          "Выручка": 9.4,
+          "Средняя дистанция": 0.46
+        },
+        {
+          "pickup_day": 1703980800000.0,
+          "Поездки": 10,
+          "Выручка": 224.62,
+          "Средняя дистанция": 2.601
+        },
+        {
+          "pickup_day": 1704067200000.0,
+          "Поездки": 70495,
+          "Выручка": 2142721.65,
+          "Средняя дистанция": 4.226508
+        },
+        {
+          "pickup_day": 1704153600000.0,
+          "Поездки": 29491,
+          "Выручка": 861406.75,
+          "Средняя дистанция": 4.152281
+        },
+        {
+          "pickup_day": 1704240000000.0,
+          "Поездки": 1,
+          "Выручка": 18.0,
+          "Средняя дистанция": 1.41
+        }
+      ],
+      "rowcount": 6
+    }
+  ],
+  "position_json": {
+    "DASHBOARD_VERSION_KEY": "v2",
+    "ROOT_ID": {
+      "id": "ROOT_ID",
+      "type": "ROOT",
+      "children": [
+        "GRID_ID"
+      ]
+    },
+    "GRID_ID": {
+      "id": "GRID_ID",
+      "type": "GRID",
+      "children": [
+        "ROW_KPI",
+        "ROW_GRAPH",
+        "ROW_TABLE",
+        "ROW_NOTE"
+      ],
+      "parents": [
+        "ROOT_ID"
+      ]
+    },
+    "HEADER_ID": {
+      "id": "HEADER_ID",
+      "type": "HEADER",
+      "meta": {
+        "text": "user27 — NYC Taxi: обзор поездок"
+      }
+    },
+    "CHART-1": {
+      "id": "CHART-1",
+      "type": "CHART",
+      "children": [],
+      "parents": [
+        "ROOT_ID",
+        "GRID_ID",
+        "ROW_KPI"
+      ],
+      "meta": {
+        "chartId": 1,
+        "sliceName": "user27 — Поездки",
+        "width": 4,
+        "height": 25
+      }
+    },
+    "CHART-2": {
+      "id": "CHART-2",
+      "type": "CHART",
+      "children": [],
+      "parents": [
+        "ROOT_ID",
+        "GRID_ID",
+        "ROW_KPI"
+      ],
+      "meta": {
+        "chartId": 2,
+        "sliceName": "user27 — Выручка",
+        "width": 4,
+        "height": 25
+      }
+    },
+    "CHART-3": {
+      "id": "CHART-3",
+      "type": "CHART",
+      "children": [],
+      "parents": [
+        "ROOT_ID",
+        "GRID_ID",
+        "ROW_KPI"
+      ],
+      "meta": {
+        "chartId": 3,
+        "sliceName": "user27 — Средняя дистанция",
+        "width": 4,
+        "height": 25
+      }
+    },
+    "ROW_KPI": {
+      "id": "ROW_KPI",
+      "type": "ROW",
+      "children": [
+        "CHART-1",
+        "CHART-2",
+        "CHART-3"
+      ],
+      "parents": [
+        "ROOT_ID",
+        "GRID_ID"
+      ],
+      "meta": {
+        "background": "BACKGROUND_TRANSPARENT"
+      }
+    },
+    "CHART-4": {
+      "id": "CHART-4",
+      "type": "CHART",
+      "children": [],
+      "parents": [
+        "ROOT_ID",
+        "GRID_ID",
+        "ROW_GRAPH"
+      ],
+      "meta": {
+        "chartId": 4,
+        "sliceName": "user27 — Выручка по районам",
+        "width": 6,
+        "height": 55
+      }
+    },
+    "CHART-5": {
+      "id": "CHART-5",
+      "type": "CHART",
+      "children": [],
+      "parents": [
+        "ROOT_ID",
+        "GRID_ID",
+        "ROW_GRAPH"
+      ],
+      "meta": {
+        "chartId": 5,
+        "sliceName": "user27 — Поездки по поставщикам",
+        "width": 6,
+        "height": 55
+      }
+    },
+    "ROW_GRAPH": {
+      "id": "ROW_GRAPH",
+      "type": "ROW",
+      "children": [
+        "CHART-4",
+        "CHART-5"
+      ],
+      "parents": [
+        "ROOT_ID",
+        "GRID_ID"
+      ],
+      "meta": {
+        "background": "BACKGROUND_TRANSPARENT"
+      }
+    },
+    "CHART-6": {
+      "id": "CHART-6",
+      "type": "CHART",
+      "children": [],
+      "parents": [
+        "ROOT_ID",
+        "GRID_ID",
+        "ROW_TABLE"
+      ],
+      "meta": {
+        "chartId": 6,
+        "sliceName": "user27 — Дневная витрина",
+        "width": 12,
+        "height": 45
+      }
+    },
+    "ROW_TABLE": {
+      "id": "ROW_TABLE",
+      "type": "ROW",
+      "children": [
+        "CHART-6"
+      ],
+      "parents": [
+        "ROOT_ID",
+        "GRID_ID"
+      ],
+      "meta": {
+        "background": "BACKGROUND_TRANSPARENT"
+      }
+    },
+    "ROW_NOTE": {
+      "id": "ROW_NOTE",
+      "type": "ROW",
+      "children": [
+        "NOTE_DATA"
+      ],
+      "parents": [
+        "ROOT_ID",
+        "GRID_ID"
+      ],
+      "meta": {
+        "background": "BACKGROUND_TRANSPARENT"
+      }
+    },
+    "NOTE_DATA": {
+      "id": "NOTE_DATA",
+      "type": "MARKDOWN",
+      "children": [],
+      "parents": [
+        "ROOT_ID",
+        "GRID_ID",
+        "ROW_NOTE"
+      ],
+      "meta": {
+        "width": 12,
+        "height": 24,
+        "code": "### Источник и качество данных\nДанные семинаров и ДЗ6: `idp.team27.team27_taxi`, 100 000 поездок. Районы — справочник `public.taxi_zones`.\n\nПоказаны все исходные строки. В CSV есть 13 строк с датами вне января 2024 года и отрицательные суммы. Они сохранены. Выручка учитывает знак amount_cents; дневная таблица включает все шесть дат."
+      }
+    }
+  },
+  "status": "PASS",
+  "repeat_same_ids": true
+}
